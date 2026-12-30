@@ -1,0 +1,172 @@
+{
+  "categories": [
+    {
+      "id": "daily",
+      "name": "Daily life",
+      "pairs": [
+        {"id": "daily-1", "type": "number", "a": "How many hours did you sleep last night?", "b": "How many hours did you spend on your phone yesterday?"},
+        {"id": "daily-2", "type": "number", "a": "How many alarms do you set on a normal morning?", "b": "How many times do you hit snooze on a normal morning?"},
+        {"id": "daily-3", "type": "text", "a": "What's the first thing you do after waking up?", "b": "What's the last thing you do before sleeping?"},
+        {"id": "daily-4", "type": "text", "a": "What do you keep losing at home?", "b": "What do you never leave home without?"},
+        {"id": "daily-5", "type": "number", "a": "How many minutes do you take to get ready?", "b": "How many minutes is your usual shower?"},
+        {"id": "daily-6", "type": "text", "a": "Which household chore do you hate the most?", "b": "Which household chore do you not mind doing?"},
+        {"id": "daily-7", "type": "text", "a": "What would you save first if your room flooded?", "b": "What's the most expensive thing in your room?"},
+        {"id": "daily-8", "type": "text", "a": "Which app do you open first in the morning?", "b": "Which app wastes most of your time?"},
+        {"id": "daily-9", "type": "number", "a": "How many unread chats do you have right now?", "b": "How many apps are on your home screen?"},
+        {"id": "daily-10", "type": "text", "a": "What sound annoys you the most?", "b": "What sound wakes you up most often?"},
+        {"id": "daily-11", "type": "text", "a": "What are you usually doing at 11 pm?", "b": "What are you usually doing at 11 am on a Sunday?"},
+        {"id": "daily-12", "type": "text", "a": "What do you do when you can't sleep?", "b": "What do you do when you're bored?"},
+        {"id": "daily-13", "type": "text", "a": "What would you buy with ₹2,000 right now?", "b": "What did you last spend about ₹2,000 on?"},
+        {"id": "daily-14", "type": "number", "a": "How many pairs of shoes do you own?", "b": "How many pairs of jeans do you own?"},
+        {"id": "daily-15", "type": "text", "a": "What's always in your bag?", "b": "What's always on your desk?"},
+        {"id": "daily-16", "type": "text", "a": "What's your go-to excuse for being late?", "b": "What's your go-to excuse for cancelling plans?"},
+        {"id": "daily-17", "type": "number", "a": "How many glasses of water do you drink in a day?", "b": "How many cups of tea or coffee do you drink in a week?"},
+        {"id": "daily-18", "type": "text", "a": "What do you do on a rainy day?", "b": "What do you do on a day with no internet?"}
+      ]
+    },
+    {
+      "id": "food",
+      "name": "Food",
+      "pairs": [
+        {"id": "food-1", "type": "text", "a": "What could you eat every day for a week?", "b": "What do you order when you can't decide?"},
+        {"id": "food-2", "type": "text", "a": "Which topping belongs on every pizza?", "b": "Which topping should never go on a pizza?"},
+        {"id": "food-3", "type": "text", "a": "What's the best midnight snack?", "b": "What's the best snack for a film?"},
+        {"id": "food-4", "type": "text", "a": "Which food could you never give up?", "b": "Which food did you hate as a kid but like now?"},
+        {"id": "food-5", "type": "text", "a": "What do you eat when you're ill?", "b": "What do you eat when you're sad?"},
+        {"id": "food-6", "type": "text", "a": "What's the best street food?", "b": "What's the best breakfast?"},
+        {"id": "food-7", "type": "number", "a": "How many slices of pizza can you eat in one go?", "b": "How many rotis can you eat in one meal?"},
+        {"id": "food-8", "type": "text", "a": "What do you usually drink at a café?", "b": "What do you usually drink at a restaurant?"},
+        {"id": "food-9", "type": "text", "a": "Which food is overrated?", "b": "Which food costs more than it should?"},
+        {"id": "food-10", "type": "text", "a": "Which dish can you cook best?", "b": "Which dish do you wish you could cook?"},
+        {"id": "food-11", "type": "text", "a": "What's the best ice cream flavour?", "b": "What's the best cake flavour?"},
+        {"id": "food-12", "type": "text", "a": "Which sauce goes with everything?", "b": "What do you dip your fries in?"},
+        {"id": "food-13", "type": "text", "a": "Which food smells terrible but tastes great?", "b": "Which food would you never eat on a first date?"},
+        {"id": "food-14", "type": "text", "a": "What would you serve guests who show up unannounced?", "b": "What would you cook for someone you like?"},
+        {"id": "food-15", "type": "number", "a": "How spicy do you like your food, from 1 to 10?", "b": "How good a cook are you, from 1 to 10?"},
+        {"id": "food-16", "type": "text", "a": "Which fruit could you eat forever?", "b": "Which fruit is the most annoying to eat?"},
+        {"id": "food-17", "type": "number", "a": "How many times did you order food in the last month?", "b": "How many times did you eat out in the last month?"},
+        {"id": "food-18", "type": "text", "a": "What's always in your fridge?", "b": "What's always in your kitchen cupboard?"}
+      ]
+    },
+    {
+      "id": "travel",
+      "name": "Travel",
+      "pairs": [
+        {"id": "travel-1", "type": "text", "a": "Which city would you love to live in?", "b": "Which city would you love to visit for a week?"},
+        {"id": "travel-2", "type": "text", "a": "What do you always forget to pack?", "b": "What do you always pack too much of?"},
+        {"id": "travel-3", "type": "text", "a": "What do you do on a long flight?", "b": "What do you do on a long train ride?"},
+        {"id": "travel-4", "type": "text", "a": "Which country has the best food?", "b": "Which country would you move to tomorrow?"},
+        {"id": "travel-5", "type": "number", "a": "How many countries do you want to visit in your life?", "b": "How many days long is a perfect holiday?"},
+        {"id": "travel-6", "type": "text", "a": "What's the first thing you do in a hotel room?", "b": "What's the first thing you do when you get home from a trip?"},
+        {"id": "travel-7", "type": "text", "a": "What one thing would you take to a desert island?", "b": "What one thing would you take on a week of camping?"},
+        {"id": "travel-8", "type": "text", "a": "What do you buy as a souvenir for yourself?", "b": "What do you bring back from a trip for your family?"},
+        {"id": "travel-9", "type": "text", "a": "What's the most annoying thing someone can do on a plane?", "b": "What's the most annoying thing someone can do in a cinema?"},
+        {"id": "travel-10", "type": "number", "a": "How many hours before a flight do you reach the airport?", "b": "How many hours could you sit on a bus without complaining?"},
+        {"id": "travel-11", "type": "text", "a": "Which tourist spot is overrated?", "b": "Which tourist spot should everyone see once?"},
+        {"id": "travel-12", "type": "text", "a": "What would you spend extra on during a trip?", "b": "What would you cut first on a cheap trip?"},
+        {"id": "travel-13", "type": "text", "a": "Where would you go for a weekend away?", "b": "Where would you take a friend visiting your city?"},
+        {"id": "travel-14", "type": "text", "a": "Which animal would you love to see in the wild?", "b": "Which animal would you hate to meet in the wild?"},
+        {"id": "travel-15", "type": "text", "a": "What do you photograph most on trips?", "b": "What do you photograph most in normal life?"},
+        {"id": "travel-16", "type": "text", "a": "What do you listen to on a road trip?", "b": "What do you listen to while exercising?"},
+        {"id": "travel-17", "type": "text", "a": "Which language would you learn overnight if you could?", "b": "Which language sounds the best?"},
+        {"id": "travel-18", "type": "text", "a": "What would you do first at the beach?", "b": "What would you do first at a hotel pool?"}
+      ]
+    },
+    {
+      "id": "screen",
+      "name": "Films and music",
+      "pairs": [
+        {"id": "screen-1", "type": "text", "a": "Which film can you watch again and again?", "b": "Which film should everyone see once?"},
+        {"id": "screen-2", "type": "text", "a": "What's your karaoke song?", "b": "Which song gets stuck in your head?"},
+        {"id": "screen-3", "type": "text", "a": "Which villain is better than the hero?", "b": "Which fictional character would you hate to live with?"},
+        {"id": "screen-4", "type": "text", "a": "Which show did you finish the fastest?", "b": "Which show did you give up on?"},
+        {"id": "screen-5", "type": "text", "a": "Which actor should play you in a film?", "b": "Which actor would you like to have dinner with?"},
+        {"id": "screen-6", "type": "text", "a": "Which fictional world would you live in?", "b": "Which fictional world would you not survive a day in?"},
+        {"id": "screen-7", "type": "text", "a": "Which superpower would you pick?", "b": "Which superpower would get you in the most trouble?"},
+        {"id": "screen-8", "type": "number", "a": "How many hours of shows do you watch in a week?", "b": "How many hours of music do you listen to in a week?"},
+        {"id": "screen-9", "type": "text", "a": "Which artist do you most want to see live?", "b": "Which artist did you play the most this year?"},
+        {"id": "screen-10", "type": "text", "a": "Which film made you cry?", "b": "Which film scared you?"},
+        {"id": "screen-11", "type": "text", "a": "What was your favourite cartoon as a kid?", "b": "Which cartoon would you still watch today?"},
+        {"id": "screen-12", "type": "text", "a": "Which emoji do you use the most?", "b": "Which emoji sums up your week?"},
+        {"id": "screen-13", "type": "text", "a": "What kind of videos do you watch the most?", "b": "What kind of videos do you always skip?"},
+        {"id": "screen-14", "type": "text", "a": "Which film title describes your love life?", "b": "Which film title describes your last exam week?"},
+        {"id": "screen-15", "type": "text", "a": "Which celebrity would you swap lives with for a day?", "b": "Which celebrity would you want to be stuck in a lift with?"},
+        {"id": "screen-16", "type": "text", "a": "Which game are you best at?", "b": "Which game makes you the angriest?"},
+        {"id": "screen-17", "type": "text", "a": "Which song would you play first at your party?", "b": "Which song would you play to make everyone go home?"},
+        {"id": "screen-18", "type": "number", "a": "How well can you sing, from 1 to 10?", "b": "How well can you dance, from 1 to 10?"}
+      ]
+    },
+    {
+      "id": "numbers",
+      "name": "Numbers",
+      "pairs": [
+        {"id": "numbers-1", "type": "number", "a": "How many close friends does a person need?", "b": "How many people would you invite to a small birthday party?"},
+        {"id": "numbers-2", "type": "number", "a": "What's the best age to be?", "b": "At what age is someone really an adult?"},
+        {"id": "numbers-3", "type": "number", "a": "What's a good age to get married?", "b": "What's a good age to buy a house?"},
+        {"id": "numbers-4", "type": "number", "a": "How many minutes late is rude?", "b": "How many minutes would you wait for a late friend?"},
+        {"id": "numbers-5", "type": "number", "a": "How many kilometres could you run without stopping?", "b": "How many kilometres would you walk to save cab money?"},
+        {"id": "numbers-6", "type": "number", "a": "How many push-ups can you do?", "b": "How many seconds can you hold your breath?"},
+        {"id": "numbers-7", "type": "number", "a": "How many rupees should a haircut cost?", "b": "How many rupees should a plain T-shirt cost?"},
+        {"id": "numbers-8", "type": "number", "a": "How many rupees would you spend on a friend's birthday gift?", "b": "How many rupees would you spend on a nice dinner out?"},
+        {"id": "numbers-9", "type": "number", "a": "How many days could you go without your phone?", "b": "How many days could you go without talking to anyone?"},
+        {"id": "numbers-10", "type": "number", "a": "At what battery percentage do you start to worry?", "b": "What percentage of your day is wasted?"},
+        {"id": "numbers-11", "type": "number", "a": "How many hours is a perfect night's sleep?", "b": "How many hours is a perfect work day?"},
+        {"id": "numbers-12", "type": "number", "a": "How many cats is too many cats?", "b": "How many children is too many children?"},
+        {"id": "numbers-13", "type": "number", "a": "How many photos did you take last week?", "b": "How many messages did you send today?"},
+        {"id": "numbers-14", "type": "number", "a": "How many books did you read this year?", "b": "How many films did you see in a cinema this year?"},
+        {"id": "numbers-15", "type": "number", "a": "How patient are you, from 1 to 10?", "b": "How tidy are you, from 1 to 10?"},
+        {"id": "numbers-16", "type": "number", "a": "How sure are you that aliens exist, from 0 to 100?", "b": "How sure are you that ghosts exist, from 0 to 100?"},
+        {"id": "numbers-17", "type": "number", "a": "How many days would you survive a zombie attack?", "b": "How many days would you survive alone in a forest?"},
+        {"id": "numbers-18", "type": "number", "a": "How many times a week do you exercise?", "b": "How many times a week do you call home?"}
+      ]
+    },
+    {
+      "id": "college",
+      "name": "College life",
+      "pairs": [
+        {"id": "college-1", "type": "text", "a": "What's your best excuse for a late assignment?", "b": "What's your best excuse for missing class?"},
+        {"id": "college-2", "type": "number", "a": "How many hours do you study the day before an exam?", "b": "How many hours do you sleep the night before an exam?"},
+        {"id": "college-3", "type": "text", "a": "Where's the best place to study?", "b": "Where's the best place to nap on campus?"},
+        {"id": "college-4", "type": "text", "a": "Which subject would you drop today?", "b": "Which subject would you study just for fun?"},
+        {"id": "college-5", "type": "text", "a": "What do you do in a boring lecture?", "b": "What do you do in a free hour between classes?"},
+        {"id": "college-6", "type": "text", "a": "What makes a good teacher?", "b": "What makes a good project partner?"},
+        {"id": "college-7", "type": "text", "a": "What's the worst thing about group projects?", "b": "What's the worst thing about exams?"},
+        {"id": "college-8", "type": "number", "a": "How many minutes before class do you wake up?", "b": "How many minutes before class do you leave for it?"},
+        {"id": "college-9", "type": "text", "a": "What would you buy with your first salary?", "b": "What would you buy if you won a scholarship?"},
+        {"id": "college-10", "type": "text", "a": "What's your dream job?", "b": "Which job would you be terrible at?"},
+        {"id": "college-11", "type": "text", "a": "Which club would you start on campus?", "b": "Which club would you never join?"},
+        {"id": "college-12", "type": "text", "a": "What should every school teach?", "b": "What should schools stop teaching?"},
+        {"id": "college-13", "type": "number", "a": "How many days before an exam do you start studying?", "b": "How many days before a deadline do you start an assignment?"},
+        {"id": "college-14", "type": "text", "a": "What would you change first about your college?", "b": "What would you change first about your old school?"},
+        {"id": "college-15", "type": "text", "a": "What do you eat between classes?", "b": "What do you eat when you stay up all night?"},
+        {"id": "college-16", "type": "text", "a": "What would get you thrown out of a library?", "b": "What would get you thrown out of an exam hall?"},
+        {"id": "college-17", "type": "text", "a": "What advice would you give a first-year student?", "b": "What good advice did you ignore?"},
+        {"id": "college-18", "type": "number", "a": "How many classes did you miss last month?", "b": "How many classes did you nearly fall asleep in last month?"}
+      ]
+    },
+    {
+      "id": "group",
+      "name": "This group",
+      "pairs": [
+        {"id": "group-1", "type": "player", "a": "Who would last the longest on a desert island?", "b": "Who would you want with you on a desert island?"},
+        {"id": "group-2", "type": "player", "a": "Who will get famous first?", "b": "Who will go viral for the wrong reason?"},
+        {"id": "group-3", "type": "player", "a": "Who is most likely to be late?", "b": "Who is most likely to cancel plans?"},
+        {"id": "group-4", "type": "player", "a": "Who would you trust with a secret?", "b": "Who would you trust with your unlocked phone?"},
+        {"id": "group-5", "type": "player", "a": "Who would laugh at the worst possible moment?", "b": "Who would cry at a cartoon?"},
+        {"id": "group-6", "type": "player", "a": "Who is the best driver, or will be?", "b": "Who would you call for help at 3 am?"},
+        {"id": "group-7", "type": "player", "a": "Who will get rich first?", "b": "Who would spend a lottery win in a week?"},
+        {"id": "group-8", "type": "player", "a": "Who wins most arguments?", "b": "Who starts most arguments?"},
+        {"id": "group-9", "type": "player", "a": "Who would survive a horror film?", "b": "Who would investigate the strange noise in a horror film?"},
+        {"id": "group-10", "type": "player", "a": "Who dresses the best?", "b": "Who takes the longest to get ready?"},
+        {"id": "group-11", "type": "player", "a": "Who will end up running a company?", "b": "Who would you want as your boss?"},
+        {"id": "group-12", "type": "player", "a": "Who takes the longest to text back?", "b": "Who sends the longest messages?"},
+        {"id": "group-13", "type": "player", "a": "Who is the best liar here?", "b": "Who would get away with a crime?"},
+        {"id": "group-14", "type": "player", "a": "Who gives the best advice?", "b": "Who is softer than they look?"},
+        {"id": "group-15", "type": "player", "a": "Who would eat anything for a dare?", "b": "Who would win an eating contest?"},
+        {"id": "group-16", "type": "player", "a": "Who would forget their own birthday?", "b": "Who would forget your birthday?"},
+        {"id": "group-17", "type": "player", "a": "Who could go the longest without a phone?", "b": "Who could go the longest without speaking?"},
+        {"id": "group-18", "type": "player", "a": "Who would make a good teacher?", "b": "Who would be a strict parent?"}
+      ]
+    }
+  ]
+}
